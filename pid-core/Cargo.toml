@@ -1,0 +1,5 @@
+[package]
+name = "pid-core"
+version = "0.1.0"
+edition = "2021"
+description = "no_std PID controller with Q16.16 fixed-point arithmetic for bare-metal targets"
